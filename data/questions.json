@@ -1,0 +1,122 @@
+[
+  {
+    "id": "bio1",
+    "course": "BIO 1201",
+    "topic": "Biomolecules",
+    "level": "Beginner",
+    "q": "Which class of biomolecules is primarily composed of amino acid monomers?",
+    "options": [
+      "Carbohydrates",
+      "Proteins",
+      "Lipids",
+      "Nucleic acids"
+    ],
+    "answer": 1,
+    "explain": "Proteins are polymers of amino acids linked by peptide bonds. Carbohydrates are built from monosaccharides, nucleic acids from nucleotides, and lipids are not generally polymers of repeating monomers."
+  },
+  {
+    "id": "bio2",
+    "course": "BIO 1201",
+    "topic": "Enzymes",
+    "level": "Intermediate",
+    "q": "What is the main effect of an enzyme on a biochemical reaction?",
+    "options": [
+      "It increases the reaction's activation energy",
+      "It changes the reaction equilibrium",
+      "It lowers activation energy",
+      "It is consumed permanently"
+    ],
+    "answer": 2,
+    "explain": "Enzymes provide an alternative reaction pathway with lower activation energy. They do not change the equilibrium position and are regenerated at the end of the catalytic cycle."
+  },
+  {
+    "id": "bio3",
+    "course": "BIO 1202",
+    "topic": "Measures of position",
+    "level": "Beginner",
+    "q": "Which measure is the middle value of an ordered dataset?",
+    "options": [
+      "Mean",
+      "Median",
+      "Range",
+      "Variance"
+    ],
+    "answer": 1,
+    "explain": "The median is the central observation after ordering data. The mean is the arithmetic average; range and variance describe dispersion."
+  },
+  {
+    "id": "bio4",
+    "course": "BIO 1203",
+    "topic": "Bacterial cell structure",
+    "level": "Intermediate",
+    "q": "Which structure is characteristic of most bacterial cells but absent from animal cells?",
+    "options": [
+      "Plasma membrane",
+      "Ribosomes",
+      "Peptidoglycan cell wall",
+      "Cytoplasm"
+    ],
+    "answer": 2,
+    "explain": "Most bacteria possess a peptidoglycan cell wall. Animal cells have plasma membranes, ribosomes and cytoplasm but no peptidoglycan wall."
+  },
+  {
+    "id": "bot1",
+    "course": "BOT 1201",
+    "topic": "Bryophytes",
+    "level": "Beginner",
+    "q": "Which generation is dominant in the typical bryophyte life cycle?",
+    "options": [
+      "Sporophyte",
+      "Gametophyte",
+      "Seed",
+      "Embryo sac"
+    ],
+    "answer": 1,
+    "explain": "Bryophytes have a dominant, photosynthetic gametophyte. The sporophyte remains attached to and nutritionally dependent on the gametophyte to varying degrees."
+  },
+  {
+    "id": "bot2",
+    "course": "BOT 1202",
+    "topic": "Meristems",
+    "level": "Intermediate",
+    "q": "Which meristem is primarily responsible for increase in stem and root length?",
+    "options": [
+      "Lateral meristem",
+      "Apical meristem",
+      "Cork cambium",
+      "Vascular cambium"
+    ],
+    "answer": 1,
+    "explain": "Apical meristems at shoot and root tips produce primary growth, increasing length. Lateral meristems contribute to secondary growth and increased girth."
+  },
+  {
+    "id": "zoo1",
+    "course": "ZOO 1201",
+    "topic": "Porifera",
+    "level": "Beginner",
+    "q": "Which feature is characteristic of sponges (Porifera)?",
+    "options": [
+      "True tissues",
+      "Water canal system",
+      "Jointed appendages",
+      "Notochord"
+    ],
+    "answer": 1,
+    "explain": "Sponges possess a water canal system used in feeding, gas exchange and waste removal. They lack true tissues, jointed appendages and a notochord."
+  },
+  {
+    "id": "zoo2",
+    "course": "ZOO 1302",
+    "topic": "Chordata",
+    "level": "Intermediate",
+    "q": "Which structure is a defining chordate feature present at least during some life stage?",
+    "options": [
+      "Exoskeleton",
+      "Notochord",
+      "Radula",
+      "Cnidocyte"
+    ],
+    "answer": 1,
+    "explain": "Chordates possess a notochord at least during embryonic or another life stage, alongside a dorsal hollow nerve cord, pharyngeal slits and a post-anal tail."
+  }
+]

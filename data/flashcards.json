@@ -1,0 +1,42 @@
+[
+  {
+    "course": "BIO 1201",
+    "front": "What is a peptide bond?",
+    "back": "A covalent bond linking the carboxyl group of one amino acid to the amino group of another, with loss of water during condensation."
+  },
+  {
+    "course": "BIO 1201",
+    "front": "Define enzyme specificity.",
+    "back": "The tendency of an enzyme to bind particular substrate(s) and catalyse a particular reaction, arising from the properties of its active site and catalytic mechanism."
+  },
+  {
+    "course": "BIO 1202",
+    "front": "What does standard deviation describe?",
+    "back": "The typical spread of observations around the arithmetic mean, expressed in the same units as the original data."
+  },
+  {
+    "course": "BIO 1203",
+    "front": "What is a biofilm?",
+    "back": "A structured microbial community attached to a surface and embedded in a self-produced extracellular matrix."
+  },
+  {
+    "course": "BOT 1201",
+    "front": "What is alternation of generations?",
+    "back": "A life cycle alternating between a multicellular haploid gametophyte and a multicellular diploid sporophyte."
+  },
+  {
+    "course": "BOT 1202",
+    "front": "What is secondary growth?",
+    "back": "Increase in girth produced mainly by lateral meristems, especially vascular cambium and cork cambium."
+  },
+  {
+    "course": "ZOO 1201",
+    "front": "What is bilateral symmetry?",
+    "back": "A body organization in which one plane divides the organism into approximately mirror-image left and right halves."
+  },
+  {
+    "course": "ZOO 1302",
+    "front": "Name four classic chordate characteristics.",
+    "back": "Notochord, dorsal hollow nerve cord, pharyngeal slits or pouches, and a post-anal tail; these occur at least during some life stage."
+  }
+]

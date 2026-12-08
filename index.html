@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A university-level Biology, Botany and Zoology learning platform aligned with Rajarata University curriculum references.">
+<meta name="theme-color" content="#102a43"><title>Rajarata Science | Learning Platform</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#home"><span class="brand-mark">R<span>+</span></span><span><b>RAJARATA</b><small>SCIENCE LEARNING</small></span></a>
+  <div class="side-label">LEARNING SPACE</div>
+  <nav id="mainNav">
+    <a href="#home" data-page="home" class="nav-link active"><span>⌂</span> Overview</a>
+    <a href="#dashboard" data-page="dashboard" class="nav-link"><span>▦</span> Student dashboard</a>
+    <a href="#courses" data-page="courses" class="nav-link"><span>▤</span> Course library</a>
+    <a href="#lessons" data-page="lessons" class="nav-link"><span>◫</span> Lesson explorer</a>
+    <a href="#quiz" data-page="quiz" class="nav-link"><span>✓</span> MCQ practice</a>
+    <a href="#flashcards" data-page="flashcards" class="nav-link"><span>▱</span> Flashcards</a>
+    <a href="#lab" data-page="lab" class="nav-link"><span>⚗</span> Virtual laboratory</a>
+    <a href="#statistics" data-page="statistics" class="nav-link"><span>⌁</span> Statistics lab</a>
+    <a href="#planner" data-page="planner" class="nav-link"><span>▣</span> Study planner</a>
+    <a href="#downloads" data-page="downloads" class="nav-link"><span>⇩</span> Download & backup</a>
+    <a href="#references" data-page="references" class="nav-link"><span>⌑</span> Academic references</a>
+  </nav>
+  <div class="sidebar-foot"><div class="status-dot"></div><span>Offline-ready learning tools</span></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="icon-btn mobile-menu" id="menuBtn" aria-label="Open menu">☰</button><div class="crumb" id="crumb">Learning / Overview</div><div class="top-actions"><label class="search-wrap"><span>⌕</span><input id="globalSearch" placeholder="Search courses, topics..." autocomplete="off"></label><button class="avatar" title="Student workspace">S</button></div></header>
+<div id="searchResults" class="search-results hidden"></div>
+<section id="appContent" class="content" aria-live="polite"></section>
+<footer><span>Rajarata Science Learning Platform</span><span>Independent educational resource · Handbook reference: 2021/2022</span></footer>
+</main></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="js/storage.js"></script><script src="js/app.js"></script>
+</body></html>

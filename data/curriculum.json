@@ -1,0 +1,556 @@
+{
+  "metadata": {
+    "institution": "Rajarata University of Sri Lanka",
+    "faculty": "Faculty of Applied Sciences",
+    "reference": "Student Handbook 2021/2022 and user-supplied course-outline screenshots",
+    "scope_note": "Course titles and topics marked 'Official outline supplied' are transcribed from the supplied screenshots. Additional course inventory entries were identified in the handbook discussion; their detailed outlines, credits, prerequisites and semester placements require direct verification before being treated as official."
+  },
+  "courses": [
+    {
+      "code": "BIO 1201",
+      "title": "Cell Biology and Biochemistry",
+      "subject": "Biology",
+      "year": 1,
+      "status": "Official outline supplied",
+      "topics": [
+        "Biomolecules and molecular organization",
+        "Inorganic ions",
+        "Carbohydrates",
+        "Lipids",
+        "Proteins",
+        "Nucleic acids",
+        "Identification of biomolecules",
+        "DNA replication",
+        "Transcription",
+        "Translation of genetic information",
+        "Cell ultrastructure",
+        "Cell division",
+        "Biological membrane structure and functions",
+        "General properties of enzymes",
+        "Mechanism of enzyme action",
+        "Enzyme kinetics",
+        "Bioenergetics"
+      ]
+    },
+    {
+      "code": "BIO 1202",
+      "title": "Statistical Methods in Biology",
+      "subject": "Biology",
+      "year": 1,
+      "status": "Official outline supplied",
+      "topics": [
+        "Scope and nature of statistics",
+        "Data collection",
+        "Visual representation of data",
+        "Measures of position",
+        "Measures of dispersion",
+        "Normal distribution and applications",
+        "Confidence intervals",
+        "Hypothesis testing",
+        "Chi-square test of independence",
+        "Chi-square goodness-of-fit test",
+        "Scatter plots and correlation",
+        "Least squares regression",
+        "Statistical software"
+      ]
+    },
+    {
+      "code": "BIO 1203",
+      "title": "General Microbiology",
+      "subject": "Biology",
+      "year": 1,
+      "status": "Official outline supplied",
+      "topics": [
+        "The microbial world",
+        "Microbial naming and classification",
+        "Microscopy",
+        "Bacterial cell structure and functions",
+        "Bacterial identification",
+        "Microbial nutrition and metabolism",
+        "Microbial growth",
+        "Microbial interactions",
+        "Ecological and economic importance of microorganisms",
+        "Plant growth-promoting rhizobacteria",
+        "Blue-green bacteria",
+        "Actinomycetes",
+        "Mycoplasma",
+        "Viruses, viroids and prions",
+        "General structural characteristics of viruses",
+        "Disease mechanisms",
+        "Host-pathogen relationships",
+        "Viruses and cancer",
+        "Antibiotic-producing microorganisms",
+        "Control of microbial growth",
+        "Microbial biofilm formation"
+      ]
+    },
+    {
+      "code": "BOT 1201",
+      "title": "Plant Diversity",
+      "subject": "Botany",
+      "year": 1,
+      "status": "Official outline supplied",
+      "topics": [
+        "Historical development of biological classification",
+        "Key events of plant evolution",
+        "Kingdom Fungi",
+        "Kingdom Protista: algae only",
+        "Kingdom Plantae: excluding Anthophytes",
+        "Economic and ecological importance of fungi",
+        "Economic and ecological importance of algae",
+        "Bryophytes",
+        "Pteridophytes",
+        "Gymnosperms",
+        "Habitat preferences",
+        "Evolutionary affinities among groups",
+        "Lichens: an alliance between kingdoms"
+      ]
+    },
+    {
+      "code": "BOT 1202",
+      "title": "Functional Plant Anatomy and Basic Wood Science",
+      "subject": "Botany",
+      "year": 1,
+      "status": "Official outline supplied",
+      "topics": [
+        "Organization of the plant body",
+        "Meristematic tissues: types, origin and functions",
+        "Primary structure of stems",
+        "Primary structure of roots",
+        "Secondary growth",
+        "Typical dicot leaf anatomy",
+        "Typical monocot leaf anatomy",
+        "Circular leaf anatomy",
+        "Anomalous secondary growth in stems and roots",
+        "Ecological plant anatomy",
+        "Habitat-related structural variation",
+        "Physical structure of wood",
+        "Chemical structure of wood",
+        "Relationship between wood anatomy and physical properties",
+        "Technical performance of timber",
+        "Timber identification with reference to local species",
+        "Wood defects",
+        "Timber grading",
+        "Wood seasoning",
+        "Wood preservation",
+        "Wood-based industries in Sri Lanka"
+      ]
+    },
+    {
+      "code": "ZOO 1201",
+      "title": "Invertebrate Diversity",
+      "subject": "Zoology",
+      "year": 1,
+      "status": "Official outline supplied",
+      "topics": [
+        "Animal body plans",
+        "Protozoan groups",
+        "Porifera",
+        "Cnidaria",
+        "Ctenophora",
+        "Platyhelminthes",
+        "Nematoda",
+        "Mollusca",
+        "Annelida",
+        "Onychophora",
+        "Arthropods",
+        "Minor invertebrate phyla",
+        "Echinodermata"
+      ]
+    },
+    {
+      "code": "ZOO 1302",
+      "title": "Vertebrate Diversity",
+      "subject": "Zoology",
+      "year": 1,
+      "status": "Official outline supplied",
+      "topics": [
+        "Chordate body plan",
+        "Major features of Phylum Chordata",
+        "Jawless fish",
+        "Jawed fish",
+        "Amphibia",
+        "Reptilia",
+        "Aves",
+        "Mammalia"
+      ]
+    },
+    {
+      "code": "ZOO 1203",
+      "title": "General Entomology",
+      "subject": "Zoology",
+      "year": 1,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Insect diversity and classification",
+        "Insect morphology",
+        "Insect physiology",
+        "Insect development and metamorphosis",
+        "Insect ecology and economic importance"
+      ]
+    },
+    {
+      "code": "BOT 2201",
+      "title": "Plant Physiology",
+      "subject": "Botany",
+      "year": 2,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Water relations",
+        "Mineral nutrition",
+        "Photosynthesis",
+        "Respiration",
+        "Translocation",
+        "Plant growth and development",
+        "Plant hormones"
+      ]
+    },
+    {
+      "code": "BOT 2202",
+      "title": "Economic Botany",
+      "subject": "Botany",
+      "year": 2,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Useful plants",
+        "Food plants",
+        "Medicinal plants",
+        "Industrial plant products",
+        "Plant resources and sustainability"
+      ]
+    },
+    {
+      "code": "BOT 2204",
+      "title": "Plant Pathology",
+      "subject": "Botany",
+      "year": 2,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Plant disease concepts",
+        "Plant pathogens",
+        "Disease symptoms and diagnosis",
+        "Host-pathogen interactions",
+        "Plant disease management"
+      ]
+    },
+    {
+      "code": "ZOO 2201",
+      "title": "Animal Histology & Physiology",
+      "subject": "Zoology",
+      "year": 2,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Animal tissues",
+        "Epithelial tissue",
+        "Connective tissue",
+        "Muscle tissue",
+        "Nervous tissue",
+        "Comparative animal physiology"
+      ]
+    },
+    {
+      "code": "ZOO 2203",
+      "title": "Animal Behaviour",
+      "subject": "Zoology",
+      "year": 2,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Foundations of animal behaviour",
+        "Behavioural mechanisms",
+        "Learning",
+        "Communication",
+        "Foraging",
+        "Social behaviour",
+        "Behavioural ecology"
+      ]
+    },
+    {
+      "code": "ZOO 2204",
+      "title": "Fish Biology",
+      "subject": "Zoology",
+      "year": 2,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Fish diversity",
+        "Fish morphology",
+        "Fish physiology",
+        "Fish reproduction",
+        "Fish ecology",
+        "Fisheries biology"
+      ]
+    },
+    {
+      "code": "ZOO 2205",
+      "title": "Embryology & Developmental Biology",
+      "subject": "Zoology",
+      "year": 2,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Gametogenesis",
+        "Fertilization",
+        "Cleavage",
+        "Gastrulation",
+        "Organogenesis",
+        "Developmental regulation"
+      ]
+    },
+    {
+      "code": "BIO 2201",
+      "title": "Systematic Biology",
+      "subject": "Biology",
+      "year": 2,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Principles of systematics",
+        "Taxonomic characters",
+        "Identification and nomenclature",
+        "Phylogenetic inference",
+        "Classification systems"
+      ]
+    },
+    {
+      "code": "BIO 2302",
+      "title": "Principles of Ecology",
+      "subject": "Biology",
+      "year": 2,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Organismal ecology",
+        "Population ecology",
+        "Community ecology",
+        "Ecosystem ecology",
+        "Energy flow",
+        "Biogeochemical cycles",
+        "Conservation ecology"
+      ]
+    },
+    {
+      "code": "BIO 2203",
+      "title": "Genetics and Evolution",
+      "subject": "Biology",
+      "year": 2,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Mendelian genetics",
+        "Chromosomal inheritance",
+        "Gene interactions",
+        "Population genetics",
+        "Natural selection",
+        "Evolutionary mechanisms"
+      ]
+    },
+    {
+      "code": "BOT 3201",
+      "title": "Plant Tissue Culture",
+      "subject": "Botany",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Plant cell totipotency",
+        "Aseptic technique",
+        "Culture media",
+        "Micropropagation",
+        "Callus culture",
+        "Applications of plant tissue culture"
+      ]
+    },
+    {
+      "code": "BOT 3202",
+      "title": "Principles and Practice of Horticulture and Landscaping",
+      "subject": "Botany",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Horticultural principles",
+        "Propagation",
+        "Planting systems",
+        "Landscape design",
+        "Ornamental plant management"
+      ]
+    },
+    {
+      "code": "BOT 3203",
+      "title": "Postharvest Technology of Plant Products",
+      "subject": "Botany",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Postharvest physiology",
+        "Maturity indices",
+        "Harvesting",
+        "Storage",
+        "Packaging",
+        "Postharvest losses",
+        "Quality management"
+      ]
+    },
+    {
+      "code": "BOT 3204",
+      "title": "Flora of Sri Lanka",
+      "subject": "Botany",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Floristic regions",
+        "Plant identification",
+        "Endemism",
+        "Vegetation types",
+        "Conservation of Sri Lankan flora"
+      ]
+    },
+    {
+      "code": "ZOO 3201",
+      "title": "Medical Entomology",
+      "subject": "Zoology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Medical insects and arachnids",
+        "Vector biology",
+        "Vector-borne diseases",
+        "Vector surveillance",
+        "Vector management"
+      ]
+    },
+    {
+      "code": "ZOO 3202",
+      "title": "Applied Parasitology",
+      "subject": "Zoology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Parasite diversity",
+        "Host-parasite relationships",
+        "Parasite life cycles",
+        "Parasitic diseases",
+        "Diagnosis and control"
+      ]
+    },
+    {
+      "code": "ZOO 3203",
+      "title": "Economic Entomology",
+      "subject": "Zoology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Beneficial insects",
+        "Insect pests",
+        "Pollination",
+        "Biological control",
+        "Integrated pest management"
+      ]
+    },
+    {
+      "code": "ZOO 3104",
+      "title": "Laboratory Techniques in Zoology",
+      "subject": "Zoology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Specimen handling",
+        "Microscopy",
+        "Dissection principles",
+        "Histological methods",
+        "Scientific recording and reporting"
+      ]
+    },
+    {
+      "code": "BIO 3201",
+      "title": "Molecular Biology",
+      "subject": "Biology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Genome organization",
+        "Gene expression regulation",
+        "Molecular techniques",
+        "Recombinant DNA concepts",
+        "Molecular analysis"
+      ]
+    },
+    {
+      "code": "BIO 3102",
+      "title": "Ecotourism",
+      "subject": "Biology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Ecotourism principles",
+        "Biodiversity interpretation",
+        "Protected areas",
+        "Community participation",
+        "Sustainable tourism"
+      ]
+    },
+    {
+      "code": "BIO 3203",
+      "title": "Environmental Pollution",
+      "subject": "Biology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Types of pollution",
+        "Pollutant fate",
+        "Environmental monitoring",
+        "Ecological impacts",
+        "Pollution control"
+      ]
+    },
+    {
+      "code": "BIO 3204",
+      "title": "Bioinformatics",
+      "subject": "Biology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Biological databases",
+        "Sequence alignment",
+        "Genome resources",
+        "Phylogenetic tools",
+        "Bioinformatics applications"
+      ]
+    },
+    {
+      "code": "BIO 3205",
+      "title": "Ecotoxicology",
+      "subject": "Biology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Toxicant exposure",
+        "Dose-response relationships",
+        "Bioaccumulation",
+        "Biomarkers",
+        "Ecological risk assessment"
+      ]
+    },
+    {
+      "code": "BIO 3206",
+      "title": "Experimental Design and Nonparametric Methods in Statistics",
+      "subject": "Biology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Experimental design principles",
+        "Sampling designs",
+        "Nonparametric tests",
+        "Assumption checking",
+        "Statistical interpretation"
+      ]
+    },
+    {
+      "code": "BIO 3207",
+      "title": "Field Project",
+      "subject": "Biology",
+      "year": 3,
+      "status": "Handbook course inventory; details require verification",
+      "topics": [
+        "Research question development",
+        "Field sampling",
+        "Data management",
+        "Analysis and interpretation",
+        "Scientific reporting"
+      ]
+    }
+  ]
+}
